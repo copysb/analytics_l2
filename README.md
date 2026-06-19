@@ -33,11 +33,18 @@ python main.py
 ```txt
 input.csv
 ```
+Также необходим файл .env с ключом от openrouter такого формата
+```txt
+OPEN_ROUTER_KEY=<key>
+````
 
 Пример структуры входного файла можно посмотреть в:
 
 ```txt
 example.csv
+```
+```txt
+.env.example
 ```
 
 Ожидаемый формат CSV:
